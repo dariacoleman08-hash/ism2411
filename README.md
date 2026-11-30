@@ -26,10 +26,10 @@ Reflection
 
 My commit messages, newest first:
 
-add .gitignore for Python and OS files
-Add files via upload
-Add files via upload with add module 7 functions: calculate_tax, apply_discount, final_price
+1. add .gitignore for Python and OS files
+2. Add files via upload with add module 7 functions: calculate_tax, apply_discount, final_price
 Initial commit
+3. correct Lab 8 reflection and commit history
 
 If I were hiring someone, their commit history would show me how organized and responsible they are with their work. Clear commit messages show that they track their progress and explain their changes. I learned that generic messages like “Add files via upload” are less helpful because they do not explain exactly what was added.
 
